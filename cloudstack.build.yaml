@@ -1,0 +1,4 @@
+stack: maven-library
+commands:
+  setup: mvn -B -s settings.xml dependency:go-offline
+  verify: mvn -B -s settings.xml verify
